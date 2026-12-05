@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "description": "本地假工具目录：模拟企业 AI agent 可调用的工具清单（无真实 LLM、无外网）。",
+  "tools": [
+    {
+      "name": "lookup_city_weather",
+      "summary": "按城市名返回合成天气（教学用假数据）",
+      "keywords": ["天气", "气温", "下雨", "weather"],
+      "args": {
+        "city": "城市中文名，缺省为北京"
+      }
+    },
+    {
+      "name": "lookup_office_tip",
+      "summary": "按关键词返回一条海淀通勤/办公小贴士",
+      "keywords": ["通勤", "地铁", "办公室", "海淀", "中关村"],
+      "args": {
+        "topic": "话题关键词，缺省为通勤"
+      }
+    },
+    {
+      "name": "echo_intent",
+      "summary": "兜底工具：把用户问题原样结构化回显，方便看清流水线",
+      "keywords": [],
+      "args": {
+        "text": "原始用户问题"
+      }
+    }
+  ]
+}
