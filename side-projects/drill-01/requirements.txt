@@ -1,0 +1,4 @@
+# Day1–2 实战：故意不引入第三方包。
+# 为什么：先练 Python 标准库（json / pathlib / argparse），
+# 虚拟环境流程也要跑一遍，但 pip 安装列表可以为空。
+# 以后 Day4+ 再往这里加 httpx / pytest 等。
